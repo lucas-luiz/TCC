@@ -1,0 +1,7 @@
+pymongo==4.20.0
+pandas==2.2.2
+polars==2.1.0
+geocodebr==0.2.0
+geopandas==1.2.0
+shapely==2.2.0
+pyogrio==0.13.0
